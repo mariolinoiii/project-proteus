@@ -12,7 +12,7 @@ ProteusSegNet is a local research application for screening calibrated SAR image
 |---|---|---|
 | Mariolino Daniel III Julabar | Project Lead & Primary Developer | SAR processing, network architecture and application implementation |
 | AlReem AlRowahi | Project design, testing and analytical support | Design, Testing & Analysis Support |
-| Sultan AlShehhi | Project analysis support | Analysis Support |
+| Sultan AlShehhi |
 
 **Faculty Advisor:** Dr. Vincent Markiet, Space42.
 
