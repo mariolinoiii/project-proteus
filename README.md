@@ -55,6 +55,11 @@ The project contributes to several **UN Sustainable Development Goals (SDGs)**:
 
 Project Proteus is not an operational system, but a **prototype** illustrating how satellite data and GeoAI can underpin SDG‑aligned monitoring and inform discussions at events such as the **UN Water Conference 2026 in Abu Dhabi**.
 
+> **Conference update (December 2026):** An improved version of
+> **ProteusSegNet** was presented at the 2026 UN Water Conference
+> in Abu Dhabi. The workflow also added **slice assembly** as a
+> preprocessing step for uploaded SAR images.
+
 ---
 
 ## Problem, Intended Users & Supported Decisions
